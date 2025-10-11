@@ -10,17 +10,18 @@ Also known as:
 * Consolidated Statements of Income
 * Profit and Loss Statement (P&L Statement)
 
-**Cash Flow Statement**
+**Cash Flow Statement**  
 Also known as:  
 * Consolidated Statements of Cash Flows
 
-**Stockholders' Equity Statement**
+**Stockholders' Equity Statement**  
 Also known as:  
 * Shareholders' Equity Statement
 
 ## Balance Sheet
 
 ## Income Statement
+
 ```
                    ADOBE INC.
         CONSOLIDATED STATEMENTS OF INCOME
