@@ -1,6 +1,6 @@
 # Basics
 
-# Types
+# Financial Statements
 **Balance Sheet**  
 Also known as:
 * Consolidated Balance Sheets
@@ -21,11 +21,11 @@ Also known as:
 ## Balance Sheet
 
 ```
-                   ADOBE INC.
-           CONSOLIDATED BALANCE SHEETS
-         (In millions, except par value)
+                      ADOBE INC.
+              CONSOLIDATED BALANCE SHEETS
+            (In millions, except par value)
 
-                   ASSETS
+                      ASSETS
 
 Current assets:                                 
   Cash and cash equivalents                          7,613
@@ -139,5 +139,63 @@ Shares for basic net income per share       450      # Shares Outstanding
 ```
 
 ## Cash Flow Statement
+
+```
+                           ADOBE INC.
+             CONSOLIDATED STATEMENTS OF CASH FLOWS
+                         (In millions)
+
+Cash flows from operating activities:
+  Net income                                               5,560
+  Adjustments to net income to net cash:
+    Depreciation, amortization and accretion                 857
+    Stock-based compensation                               1,833
+    Reduction of operating lease right-of-use assets          77
+    Lease-related asset impairments                           78
+    Deferred income taxes                                   (468)
+    Unrealized losses (gains) on investments, net            (35)
+    Other non-cash items                                      10
+    Changes in operating assets and liabilities, net
+      Trade receivables, net                                 143
+      Prepaid expenses and other assets                     (616)
+      Trade payables                                          44
+      Accrued expenses and other liabilities                 196  
+      Income taxes payable                                    68
+      Deferred revenue                                       309
+                                                          -------
+        Net cash provided by operating activities          8,056
+                                                          -------
+
+Cash flows from investing activities:
+  Purchases of short-term investments                        (59)
+  Maturities of short-term investments                       486
+  Proceeds from sales of short-term investments               11
+  Acquisitions, net of cash acquired                          -- 
+  Purchases of property and equipment                       (183)
+  Purchases of long-term investments, intangibles & assets  (108)
+  Proceeds from sales of long-term investments & assets        2
+                                                          -------
+    Net cash provided by (used for) investing activities     149
+                                                          -------
+
+Cash flows from financing activities:
+  Repurchases of common stock                             (9,500)
+  Proceeds from re-issuance of treasury stock                361
+  Taxes related to net share settlement of equity awards    (677)
+  Proceeds from issuance of debt                            1997
+  Repayment of debt                                           --
+  Other financing activities, net                             95
+                                                         ---------
+    Net cash used for financing activities                (7,724)
+                                                         --------- 
+
+Effect of foreign currency exchange rates on cash             (9)
+Net change in cash and cash equivalents                      472
+Cash and cash equivalents at beginning of year             7,141
+                                                          ======= 
+Cash and cash equivalents at end of year                   7,613
+                                                          =======
+
+```
 
 ## Stockholders' Equity Statement
