@@ -2,7 +2,7 @@
 
 # Types
 **Balance Sheet**  
-Also known as:  
+Also known as:
 * Consolidated Balance Sheets
 
 **Income Statement**  
@@ -20,6 +20,65 @@ Also known as:
 
 ## Balance Sheet
 
+```
+                   ADOBE INC.
+           CONSOLIDATED BALANCE SHEETS
+         (In millions, except par value)
+
+                   ASSETS
+
+Current assets:                                 
+  Cash and cash equivalents                          7,613
+  Short-term investments                               273
+  Trade receivables, net                             2,072
+  Prepaid expenses, other current assets             1,274
+    Total current assets                            11,232        
+Property and equipment, net                          1,936
+Operating lease right-of-use assets, net               281
+Goodwill                                            12,788
+Other intangibles, net                                 782
+Deferred income taxes                                1,657
+Other assets                                         1,554
+                                                   ========          
+    Total assets                                    30,230
+                                                   ========  
+
+           LIABILITIES AND STOCKHOLDERS’ EQUITY
+
+Current liabilities:
+  Trade payables                                       361
+  Accrued expenses                                   2,336
+  Debt                                               1,499
+  Deferred revenue                                   6,131
+  Income taxes payable                                 119
+  Operating lease liabilities                           75
+                                                   -------- 
+    Total current liabilities                       10,521
+                                                   --------
+Long-term liabilities:
+  Debt                                               4,129
+  Deferred revenue                                     128
+  Income taxes payable                                 548
+  Operating lease liabilities                          353                   
+  Other liabilities                                    446
+                                                   ========
+     Total liabilities                              16,125
+                                                   ======== 
+Stockholders’ equity:
+  Preferred stock                                    --
+  Common stock                                       --
+  Additional paid-in capital                        13,419  
+  Retained earnings                                 38,470
+  Accumulated other comprehensive income (loss)       (201)
+  Treasury stock, at cost                          (37,583)
+                                                   --------                                          
+    Total stockholders’ equity                      14,105
+                                                   --------
+                                                   ======== 
+    Total liabilities and stockholders’ equity      30,230
+                                                   ======== 
+
+```
 ## Income Statement
 
 ```
