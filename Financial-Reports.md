@@ -1,4 +1,26 @@
-# Basics
+# Accounting
+* Accrual
+* Cash
+
+# General
+## Reporting
+* IFRS - International Financial Reporting Standards 
+* GAAP - Generally Accepted Accounting Principles 
+  * More specifically U.S. GAAP
+
+## Shares
+* Shares Outstanding - Shares outstanding include those held by shareholders and company insiders
+* Floating Shares (or float) - floating stock represents only those shares available for trading
+
+## Earnings
+* Unadjusted Earnings = GAAP standard  
+* Adjusted Net Earnings = Non-GAAP standard or Non-GAAP Financial Measure  
+
+
+* LTM Last Twelve Months = Latest Fiscal Year Financial Data + Recent YTD Data – Prior YTD Data  
+* TTM - Trailing Twelve Months  
+* NTM - Next Twelve Months  
+
 
 # Financial Statements
 **Balance Sheet**  
@@ -79,6 +101,23 @@ Stockholders’ equity:
                                                    ======== 
 
 ```
+### Terminology
+Dividend
+Dividend Per Share (DPS)
+Dividend Yield = Dividend/MC or DPS/PPS
+Dividend Payout Ratio = Dividend/Net Income
+
+Debt
+Current Debt
+  Short term debt/borrowing
+  Current portion of Long Term Debt
+  Current portion of Capital Lease Obligations
+  
+Long Term Debt or Non-current Debt
+  Includes Capital Lease
+
+
+
 ## Income Statement
 
 ```
@@ -86,7 +125,7 @@ Stockholders’ equity:
         CONSOLIDATED STATEMENTS OF INCOME
        (In millions, except per share data)
 
-Revenue:                                             # Sales
+Revenue:                                             # Sales, Top Line
   Subscription                           20,521
   License                                   386
   Service                                   598
@@ -105,9 +144,9 @@ Cost of Revenue:                                     # Cost Of Goods Sold (COGS)
 Gross Profit                             19,147
 
 Operating expenses:
-  Research & Development                  3,944
-  Sales & Marketing                       5,764
-  General & Administrative                1,529
+  Research & Development                  3,944      # Technology
+  Sales & Marketing                       5,764      # Marketing and Advertising
+  General & Administrative                1,529      # SG&A, Selling, General & Administrative
   Acquisition termination fee             1,000
   Depreciation of tangibles                   0      
   Amortization of intangibles               169
@@ -129,7 +168,7 @@ Income before Taxes                       6,931
 Provision for Taxes                       1,371
 
                                          =======
-Net Income                                5,560      # Earnings 
+Net Income                                5,560      # Earnings, Bottom Line
                                          =======
 
 Basic Net Income Per Share                12.43      # Basic Earnings Per Share (Basic EPS)
@@ -137,6 +176,36 @@ Shares for basic net income per share       447      # Floating Shares or Float
 Diluted Net Income Per Share              12.36      # Diluted Earnings Per Share (Diluted EPS)
 Shares for basic net income per share       450      # Shares Outstanding
 ```
+
+### Terminology
+* Gross = Total
+* Net = Gross - Something
+* Income = Earnings = Profit
+* Profit = Revenue - Expense (Cost) 
+* Margin = Percentage (not difference)
+* Multiple = Ratio
+
+Net Sales (or Revenue) = Gross Sales - Sales returned  
+Gross Profit = Net Revenue - Cost of Revenue  
+Gross Profit Margin = Gross Margin = Gross Profit / Net Revenue  
+
+Operating Income = Net Revenue - COGS - Operating Expenses - Depreciation - Amortization  
+  Earnings from Operations    
+  Earnings Before Interest and Taxes (EBIT)   
+  Does not include non-operating income and expenses  
+Operating Profit Margin = Operating Margin = Operating Income / Net Revenue  
+
+Net income = Revenue – Expenses
+Net income = Revenue – Expenses + Non-operating income – Non-operating expenses + Gains – Losses
+Non-operating income - E.g. interest earned and dividend income
+Gains - E.g. sale of assets
+Non-operating expenses - E.g. Interest paid
+Losses - E.g. sale of assets
+Net Profit Margin = Net Income / Total Revenue 
+  Net Margin, Profit Margin
+
+Earnings = Net Income
+
 
 ## Cash Flow Statement
 
@@ -197,5 +266,12 @@ Cash and cash equivalents at end of year                   7,613
                                                           =======
 
 ```
+### Terminology
+Income statement reduces capex on an accrual basis through depreciation and amortization
+Operating cash flow adds DA back
+Actual capex for the year is reported in Cash from Investing
+FCF = Cash from Operations - Capex
+FCF = Cash from Operations - Capex - Stock Based Compensation
+
 
 ## Stockholders' Equity Statement
